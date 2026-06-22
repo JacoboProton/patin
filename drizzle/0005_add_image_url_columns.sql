@@ -1,0 +1,23 @@
+ALTER TABLE "backpacks" ADD COLUMN "image_url" text;--> statement-breakpoint
+ALTER TABLE "bearings" ADD COLUMN "image_url" text;--> statement-breakpoint
+ALTER TABLE "belts" ADD COLUMN "image_url" text;--> statement-breakpoint
+ALTER TABLE "bushings" ADD COLUMN "image_url" text;--> statement-breakpoint
+ALTER TABLE "caps" ADD COLUMN "image_url" text;--> statement-breakpoint
+ALTER TABLE "elbow_pads" ADD COLUMN "image_url" text;--> statement-breakpoint
+ALTER TABLE "griptapes" ADD COLUMN "image_url" text;--> statement-breakpoint
+ALTER TABLE "hardware" ADD COLUMN "image_url" text;--> statement-breakpoint
+ALTER TABLE "helmets" ADD COLUMN "image_url" text;--> statement-breakpoint
+ALTER TABLE "knee_pads" ADD COLUMN "image_url" text;--> statement-breakpoint
+ALTER TABLE "pants" ADD COLUMN "image_url" text;--> statement-breakpoint
+ALTER TABLE "patches" ADD COLUMN "image_url" text;--> statement-breakpoint
+ALTER TABLE "riser_pads" ADD COLUMN "image_url" text;--> statement-breakpoint
+ALTER TABLE "skate_shoes" ADD COLUMN "image_url" text;--> statement-breakpoint
+ALTER TABLE "skates" ADD COLUMN "image_url" text;--> statement-breakpoint
+ALTER TABLE "socks" ADD COLUMN "image_url" text;--> statement-breakpoint
+ALTER TABLE "stickers" ADD COLUMN "image_url" text;--> statement-breakpoint
+ALTER TABLE "sunglasses" ADD COLUMN "image_url" text;--> statement-breakpoint
+ALTER TABLE "t_shirts" ADD COLUMN "image_url" text;--> statement-breakpoint
+ALTER TABLE "tool_bags" ADD COLUMN "image_url" text;--> statement-breakpoint
+ALTER TABLE "tools" ADD COLUMN "image_url" text;--> statement-breakpoint
+ALTER TABLE "trucks" ADD COLUMN "image_url" text;--> statement-breakpoint
+ALTER TABLE "wheels" ADD COLUMN "image_url" text;
